@@ -1,0 +1,33 @@
+{
+  "id": "fenrus",
+  "recipe": "fenrus-v1",
+  "version": "26.10.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-fenrus#readme",
+  "official": "https://github.com/revenz/Fenrus",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Fenrus",
+      "auth": "Fenrus contributors",
+      "descript": "Create a personal dashboard with groups, links, and widgets for frequently used apps.",
+      "important": "Open port 19257 on a trusted network and create your administrator account.",
+      "release_note": "Initial TOS package for Fenrus 26.10."
+    },
+    "zh-cn": {
+      "name": "Fenrus",
+      "auth": "Fenrus 贡献者",
+      "descript": "用分组、链接和小组件创建个人仪表盘，集中访问常用应用。",
+      "important": "请在可信网络访问 19257 端口并创建管理员账号。",
+      "release_note": "首次发布 Fenrus 26.10 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "Fenrus",
+      "auth": "Fenrus 貢獻者",
+      "descript": "用群組、連結及小工具建立個人儀表板，集中存取常用應用程式。",
+      "important": "請於可信網絡使用 19257 連接埠並建立管理員帳戶。",
+      "release_note": "首次發佈 Fenrus 26.10 的 TOS 安裝套件。"
+    }
+  }
+}
